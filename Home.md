@@ -8,8 +8,45 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
 
 ### Sprint 1 - Missões
 Sprint com o objetivo de criar uma estrutura básica das missões que o usuário poderá interagir no app. Possui dois épicos:
-  - **[Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores/candidatos.
+  - **[Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
+    - [Cadastro de usuário via formulário](https://github.com/RedeLab/TamoJunto/issues/5) / [Facebook](https://github.com/RedeLab/TamoJunto/issues/6)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816418-69d5c8ce-416c-11e8-8d1e-ed4acde2a810.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816703-0f9df308-416d-11e8-92fe-0031ea5ae4cf.png" width="150px"/>
+
+
+    - [Ambientação do usuário (missão tutorial)](https://github.com/RedeLab/TamoJunto/issues/7)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816491-9636ff96-416c-11e8-83b2-416e0e8a924d.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816493-96739b36-416c-11e8-819e-45ea8776665a.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816494-96b3c274-416c-11e8-9e0b-a95b0e003afb.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816572-c6791f86-416c-11e8-9874-2c271b217353.png" width="150px"/>
+
+    - [Login](https://github.com/RedeLab/TamoJunto/issues/8)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816418-69d5c8ce-416c-11e8-8d1e-ed4acde2a810.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816400-5f17f1b4-416c-11e8-935d-efc2d52aa19f.png" width="150px"/>
+
+
   - **[Feed de missões](https://github.com/RedeLab/TamoJunto/milestone/1)** para permitir a listagem, criação, apresentação, aceite e recusa das missões.
+
+    - [Listar Missões](https://github.com/RedeLab/TamoJunto/issues/1)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816838-60ba8ada-416d-11e8-801d-20c54034e880.png" width="150px"/>
+
+    - [Cadastrar Missões](https://github.com/RedeLab/TamoJunto/issues/2)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816800-4dde8100-416d-11e8-83d3-81692b65b35b.png" width="150px"/>
+       <img src="https://user-images.githubusercontent.com/11432392/38816799-4da1161c-416d-11e8-9b75-87538cee1ad5.png" width="150px"/>
+
+    - [Apresentar Missão](https://github.com/RedeLab/TamoJunto/issues/3)
+
+       <img src="https://user-images.githubusercontent.com/11432392/38816781-40c91a66-416d-11e8-9bb2-d36baf582f0f.png" width="150px"/>
+
+    - [Aceitar/Recusar Missão](https://github.com/RedeLab/TamoJunto/issues/4)
+
+       <img src="" width="150px"/>
+
 
 ### Sprint 2 - Acompanhamento
 Sprint com o objetivo de criar mecanismos para que o usuário acompanhe suas missões, realizando missões e recebendo suas recompensas. Com três épicos:
