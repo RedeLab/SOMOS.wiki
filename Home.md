@@ -15,7 +15,6 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
   - **[Planejamento Estratégico](https://github.com/RedeLab/TamoJunto/milestone/3)** para permitir a listagem, criação, apresentação, aceite e recusa das missões.
 
     - [Pesquisa de entendimento com candidatos](https://github.com/RedeLab/TamoJunto/issues/10)
-    - [Benchmark com apps cívicos](https://github.com/RedeLab/TamoJunto/issues/11)
     - [Definição das causas a partir dos 18 eixos estratégicos](https://github.com/RedeLab/TamoJunto/issues/12)
 
   - **[US1 - Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
