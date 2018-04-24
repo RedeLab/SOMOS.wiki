@@ -10,9 +10,9 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
 
 
 ### Sprint 1 - Missões
-**Data de início:**
+**Data de início: 24/04/2018**
 
-**Data de fim:**
+**Data de fim: 08/05/2018**
 
 **Objetivo:** Criar uma estrutura básica das missões que o usuário poderá interagir no app.
   - **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
