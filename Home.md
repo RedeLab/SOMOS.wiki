@@ -25,7 +25,7 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
 - **[Missão tutorial](https://github.com/RedeLab/TamoJunto/milestone/4)** para acolher a vinda do usuário na plataforma, oferecer uma narrativa que dê sentido e significado a sua experiência e convidá-lo a iniciar o seu engajamento, criando ou apoiando uma campanha 
 
 
-  - **[US1 - Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
+- **[US1 - Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
     - [Cadastro de usuário via formulário](https://github.com/RedeLab/TamoJunto/issues/5) / [Facebook](https://github.com/RedeLab/TamoJunto/issues/6)
 
        <img src="https://user-images.githubusercontent.com/11432392/38816418-69d5c8ce-416c-11e8-8d1e-ed4acde2a810.png" width="150px"/>
@@ -45,7 +45,7 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
        <img src="https://user-images.githubusercontent.com/11432392/38816400-5f17f1b4-416c-11e8-935d-efc2d52aa19f.png" width="150px"/>
 
 
-  - **[US2 - Feed de missões](https://github.com/RedeLab/TamoJunto/milestone/1)** para permitir a listagem, criação, apresentação, aceite e recusa das missões.
+ - **[US2 - Feed de missões](https://github.com/RedeLab/TamoJunto/milestone/1)** para permitir a listagem, criação, apresentação, aceite e recusa das missões.
 
     - [Listar Missões](https://github.com/RedeLab/TamoJunto/issues/1)
 
