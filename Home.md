@@ -6,6 +6,9 @@ Aqui apresentamos um acompanhamento do desenvolvimento do aplicativo TamoJunto e
 
 O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada novo planejamento, adicionaremos aqui as novidades.
 
+
+
+
 ### Sprint 1 - Missões
 **Data de início:**
 
