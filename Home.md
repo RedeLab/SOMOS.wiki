@@ -16,9 +16,9 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
 
 **Objetivo:** Criar uma estrutura básica das missões que o usuário poderá interagir no app.
   - **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
-
     - [Pesquisa para entendimento de candidato/ coordenador de campanha](https://github.com/RedeLab/TamoJunto/issues/10)
     - [Pesquisa para entendimento de apoiador](https://github.com/RedeLab/TamoJunto/issues/12)
+    - [Pesquisa para entendimento de coordenador de comitê regional](https://github.com/RedeLab/TamoJunto/issues/13)
 
   - **[US1 - Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
     - [Cadastro de usuário via formulário](https://github.com/RedeLab/TamoJunto/issues/5) / [Facebook](https://github.com/RedeLab/TamoJunto/issues/6)
