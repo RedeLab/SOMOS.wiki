@@ -21,10 +21,6 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
     - [Pesquisa para entendimento de apoiador](https://github.com/RedeLab/TamoJunto/issues/12)
     - [Pesquisa para entendimento de coordenador de comitê regional](https://github.com/RedeLab/TamoJunto/issues/13)
 
-- **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
-    - [Pesquisa para entendimento de candidato/ coordenador de campanha](https://github.com/RedeLab/TamoJunto/issues/10)
-    - [Pesquisa para entendimento de apoiador](https://github.com/RedeLab/TamoJunto/issues/12)
-    - [Pesquisa para entendimento de coordenador de comitê regional](https://github.com/RedeLab/TamoJunto/issues/13)
 
 - **[Missão tutorial](https://github.com/RedeLab/TamoJunto/milestone/4)** para acolher a vinda do usuário na plataforma, oferecer uma narrativa que dê sentido e significado a sua experiência e convidá-lo a iniciar o seu engajamento, criando ou apoiando uma campanha 
 
