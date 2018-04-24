@@ -14,11 +14,20 @@ O projeto foi separado inicialmente em 4 sprints para desenvolvimento. A cada no
 
 **Data de fim: 08/05/2018**
 
-**Objetivo:** Criar uma estrutura básica das missões que o usuário poderá interagir no app.
-  - **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
+**Objetivo:** Criar uma estrutura básica das campanhas e caixa de entrada para interação dos usuários por meio das missões (criação, sugestão) e publicações.
+  
+- **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
     - [Pesquisa para entendimento de candidato/ coordenador de campanha](https://github.com/RedeLab/TamoJunto/issues/10)
     - [Pesquisa para entendimento de apoiador](https://github.com/RedeLab/TamoJunto/issues/12)
     - [Pesquisa para entendimento de coordenador de comitê regional](https://github.com/RedeLab/TamoJunto/issues/13)
+
+- **[Entendimento de usuários](https://github.com/RedeLab/TamoJunto/milestone/3)** para embasar o desenvolvimento do app com foco naqueles para quem ele deverá servir.
+    - [Pesquisa para entendimento de candidato/ coordenador de campanha](https://github.com/RedeLab/TamoJunto/issues/10)
+    - [Pesquisa para entendimento de apoiador](https://github.com/RedeLab/TamoJunto/issues/12)
+    - [Pesquisa para entendimento de coordenador de comitê regional](https://github.com/RedeLab/TamoJunto/issues/13)
+
+- **[Missão tutorial](https://github.com/RedeLab/TamoJunto/milestone/4)** para acolher a vinda do usuário na plataforma, oferecer uma narrativa que dê sentido e significado a sua experiência e convidá-lo a iniciar o seu engajamento, criando ou apoiando uma campanha 
+
 
   - **[US1 - Cadastro/ambientação de usuários](https://github.com/RedeLab/TamoJunto/milestone/2)** para permitir o login no sistema e a apresentação da plataforma aos novos apoiadores e candidatos.
     - [Cadastro de usuário via formulário](https://github.com/RedeLab/TamoJunto/issues/5) / [Facebook](https://github.com/RedeLab/TamoJunto/issues/6)
